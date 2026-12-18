@@ -13,9 +13,9 @@ The guide is also in the app: **Settings → User guide**. It's rebuilt with eve
 Stockroom answers three questions at a glance: **what is my kit worth**, **what film is in which camera**, and **what film have I got left**.
 
 - Every camera, lens and film is a card with a picture. Tap a card to open its page.
-- It knows over 650 cameras, 209 lenses and 92 films. Pick yours from the list and the specs fill themselves in.
+- It knows over 1,100 cameras, 209 lenses and 92 films. Pick yours from the list and the specs fill themselves in.
 - Your data stays on your iPhone, inside Scriptable. There's no account and no server.
-- It goes online to check for updates, to read eBay sold prices, and to open links you tap.
+- It goes online to check for updates, to read eBay prices, and to open links you tap.
 
 ### Setting up
 <!-- also: first time, welcome, getting started, example kit, demo, try it, onboarding -->
@@ -27,11 +27,13 @@ The first time you open Stockroom it shows a welcome screen.
 - **Try it with an example kit** fills it with made-up cameras, lenses and film so you can see how everything works. Clear it from **Settings → Clear the example kit** when you're ready.
 
 ### Getting around
-<!-- also: tabs, tab bar, navigation, pages, sheets, back, cancel, close, plus button, menu -->
+<!-- also: tabs, tab bar, navigation, pages, sheets, back, cancel, close, plus button, menu, swipe, gestures, pull down to close -->
 
 Stockroom has three tabs in the bar at the bottom: **Gear**, **Film** and **Settings**.
 
-- Tap any card to open its page. The round button at the top left closes it, or goes back if you opened one page from another.
+- Tap any card to open its page. The round button at the top left closes it, or goes back if you opened one page from another. You can also **pull a page down** or **swipe in from the left edge** to close it.
+- **Swipe left or right** on a tab to move to the next one.
+- Pull a sheet down by its handle, or flick it, to close it.
 - **Edit** at the top right of a page changes it. Adding or changing anything opens a sheet from the bottom: **Cancel** leaves without saving; **Save** or **Add** keeps your changes.
 - The amber **+** at the top of a tab adds something there. The dashed card at the end of each grid does the same.
 - Deleting anything shows **Undo** for five seconds.
@@ -81,7 +83,7 @@ To delete something, open it, tap **Edit**, and **Delete** is at the bottom.
 <!-- also: picture, render, drawing, image, look, colour, chrome, black, style, year, appearance of camera -->
 <!-- shot: look | The Look section: the drawing follows the style, metal, covering and year you pick. -->
 
-Every camera gets a drawing, made from four choices in the **Look** section of its form:
+Every camera gets a three-quarter drawing, lit from above like a product photo, made from four choices in the **Look** section of its form:
 
 - **Style**: classic SLR, autofocus SLR, rangefinder, point and shoot, twin-lens reflex, medium format, instant, mirrorless or large format.
 - **Metal**: chrome, black, champagne or titanium.
@@ -104,12 +106,25 @@ Accessories are everything else: flashes, light meters, filters, viewfinders, fi
 <!-- also: value, valuation, market price, second hand price, ebay, sold listings, mpb, check price, average, refresh prices -->
 <!-- shot: prices | Prices: what it's worth, the range it sold for, and where to look. -->
 
-Stockroom reads recent **eBay sold listings** for each item and uses the middle of them: it leaves out the cheapest and dearest quarter, and anything far from the rest, so a stray lens cap or a boxed mint example doesn't move the figure. It needs at least three sales.
+eBay doesn't let apps read its web pages, so Stockroom gets prices two ways:
 
-- **Check eBay prices** on Gear checks everything you own. **Prices** on an item's page checks just that one, and shows the range it sold for and links to eBay and MPB if you want to look yourself.
-- When Stockroom opens it rechecks prices older than **Settings → Recheck prices after**. Turn **Check eBay prices on launch** off if you'd rather not.
-- You can always type a value yourself in **Edit**. Every value is kept, so you can see how it's changed.
+- **With eBay keys** (best): Stockroom asks eBay's official API for used listings of each item and uses the middle of them: it leaves out the cheapest and dearest quarter, and anything far from the rest, so a stray lens cap or a boxed mint example doesn't move the figure. It needs at least three listings. These are **asking prices** of live listings, so the page says **Listed range**.
+- **Without keys**: **Prices** on an item's page opens eBay's **sold listings** for it inside Stockroom. Have a look, then close it, and Stockroom averages the sold prices on the page the same way and shows the **Sold range**.
+
+- **Check eBay prices** on Gear checks everything you own (it needs keys). **Prices** on an item's page checks just that one, and links to eBay and MPB if you want to look yourself.
+- When Stockroom opens it rechecks prices older than **Settings → Recheck prices after**, if you've added keys. Turn **Check eBay prices on launch** off if you'd rather not.
 - Prices are a guide to what gear sells for, not an offer.
+
+### eBay keys
+<!-- also: ebay api, api key, client id, client secret, app id, cert id, developer account, keychain -->
+
+Keys let Stockroom ask eBay for prices on its own. They're free:
+
+1. Sign up at **developer.ebay.com** (approval can take a working day).
+2. Under **Application keys**, make a **Production** keyset.
+3. In Stockroom go to **Settings → eBay keys** and paste the **App ID (Client ID)** and **Cert ID (Client Secret)**, then **Save**.
+
+The keys are kept in your iPhone's **Keychain**, never in Stockroom's data file, backups or exports. **Remove keys** in the same place deletes them.
 
 ### Selling and wishlist
 <!-- also: sold, for sale, selling, wishlist, want, buy, profit, made, lost, target price -->
@@ -178,7 +193,7 @@ Then turn on **I've made the shortcut**. Stockroom can't read or add tags in Pho
 **Light**, **Dark** or **Auto** (follows your iPhone). The new look spreads out in a circle from where you tap.
 
 ### Preferences
-<!-- also: currency, pounds, dollars, euros, recheck prices, automatic prices, price checks, settings -->
+<!-- also: currency, pounds, dollars, euros, ebay keys, recheck prices, automatic prices, price checks, settings -->
 
 - **Currency**: pounds, US dollars or euros. It also picks which eBay and MPB sites prices come from.
 - **Check eBay prices on launch** and **Recheck prices after**: see **Prices from eBay**.

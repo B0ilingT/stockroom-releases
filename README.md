@@ -4,11 +4,11 @@
 
 Your cameras, lenses and film in one place, and what your kit is worth. Stockroom is an iPhone app that runs inside [Scriptable](https://scriptable.app). No account, no server: everything stays on your phone.
 
-**Version 1.0.4**
+**Version 1.0.5**
 
 ## What it does
 
-- **Gear and its value.** A card for every camera, lens and accessory, with a drawing of it and its average price from eBay sold listings. A built-in database of hundreds of cameras and lenses fills in the specs.
+- **Gear and its value.** A card for every camera, lens and accessory, with a drawing of it and its average price from eBay. A built-in database of hundreds of cameras and lenses fills in the specs.
 - **Film.** A card for every stock with its box art, how many rolls are left and what it cost. Stocks you've run out of stay as greyed cards.
 - **What's loaded where.** Load a roll into a camera, rate it at any ISO (push and pull are worked out for you), finish it and mark it developed.
 - **Selling and buying.** Mark gear for sale, sold (with what you made) or on your wishlist with a target price.
