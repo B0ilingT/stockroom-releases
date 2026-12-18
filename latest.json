@@ -1,5 +1,5 @@
 {
- "version": "1.0.1",
- "notes": "• Sheets, the page header and detail pages now start below Scriptable's own Close and Share buttons, so their buttons can always be tapped.",
+ "version": "1.0.2",
+ "notes": "• The top of every page sits just below Scriptable's Close and Share buttons instead of far below them. The gap now follows where Scriptable places the app on the screen.",
  "url": "https://raw.githubusercontent.com/B0ilingT/stockroom-releases/main/Stockroom.js"
 }
