@@ -1,5 +1,5 @@
 {
- "version": "1.0.2",
- "notes": "• The top of every page sits just below Scriptable's Close and Share buttons instead of far below them. The gap now follows where Scriptable places the app on the screen.",
+ "version": "1.0.4",
+ "notes": "• Smoother motion. Pages now zoom out of the card you tap and back into it using only movement and fading, so nothing is redrawn mid-animation. Every animation ends exactly where things come to rest, so there's no jump at the end. Sheets slide all the way away instead of vanishing, cards rise in more quickly, and price tags no longer blur what's behind them, which made scrolling stutter.\n• Prices work with eBay's new page layout. If eBay sends the app something unexpected, Stockroom reads the page the way Safari would instead. When eBay shows no sold listings, it says so.\n• About 230 more cameras, mostly compacts and half-frame cameras, for over 650 in all. Cameras sold under more than one name can be found by any of them.",
  "url": "https://raw.githubusercontent.com/B0ilingT/stockroom-releases/main/Stockroom.js"
 }
