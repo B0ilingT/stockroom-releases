@@ -1,5 +1,5 @@
 {
- "version": "1.0.7",
- "notes": "• Real sold prices. Add a free CompsAPI key in Settings → Price services and Stockroom gets eBay sold prices, not just what's listed. eBay keys still work, and are used when CompsAPI finds no sales.\n• Set a price yourself. Prices on any item now has a box to type its price. Prices you set aren't rechecked when Stockroom opens.\n• The eBay page that opened inside Stockroom, and didn't work, is gone. Look it up yourself opens eBay's sold listings in Safari instead.",
+ "version": "1.0.8",
+ "notes": "• Nearly 1,500 lenses, up from about 200: the camera makers' own and the big independents (Sigma, Tamron, Tokina, Samyang, Zeiss, Voigtländer, Laowa, Viltrox, TTArtisan, 7Artisans and more) on every common mount, from the open Lensfun database.\n• Sony E: every A7, A9, A1, A6000-series, NEX and ZV camera, and about 190 E-mount lenses.",
  "url": "https://raw.githubusercontent.com/B0ilingT/stockroom-releases/main/Stockroom.js"
 }

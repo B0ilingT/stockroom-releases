@@ -13,7 +13,7 @@ The guide is also in the app: **Settings → User guide**. It's rebuilt with eve
 Stockroom answers three questions at a glance: **what is my kit worth**, **what film is in which camera**, and **what film have I got left**.
 
 - Every camera, lens and film is a card with a picture. Tap a card to open its page.
-- It knows over 1,100 cameras, 209 lenses and 92 films. Pick yours from the list and the specs fill themselves in.
+- It knows over 1,200 cameras, nearly 1,500 lenses and 92 films. Pick yours from the list and the specs fill themselves in.
 - Your data stays on your iPhone, inside Scriptable. There's no account and no server.
 - It goes online to check for updates, to read eBay prices, and to open links you tap.
 
@@ -71,7 +71,7 @@ Tap a camera card to open its page:
 <!-- also: new camera, new lens, add gear, edit, change, delete, camera list, database, find, search, specs, mount -->
 <!-- shot: add | Adding a camera: find it in the list and the rest fills itself in. -->
 
-Tap **+**, then **Camera** or **Lens**. Start typing in **Find in cameras** (or lenses), for example "FM2" or "Summicron 50", and pick it. A camera sold under two names, such as the Pentax Espio and IQZoom, is found by either. The brand, model, type, mount, format, years, shutter speeds and metering fill themselves in, or for a lens its focal length, apertures, filter size and closest focus. Not in the list? Type the details in yourself.
+Tap **+**, then **Camera** or **Lens**. Start typing in **Find in cameras** (or lenses), for example "FM2" or "Summicron 50", and pick it. A camera sold under two names, such as the Pentax Espio and IQZoom, is found by either. The brand, model, type, mount, format, years, shutter speeds and metering fill themselves in, or for a lens its focal length, apertures, filter size and closest focus. Not in the list? Type the details in yourself: every box can be filled in by hand. The lens list covers the main makers and the big independents (Sigma, Tamron, Tokina, Samyang, Zeiss, Voigtländer, Laowa, Viltrox, TTArtisan, 7Artisans and more) on every common mount, including Sony E; most of it comes from the open Lensfun database, so those lenses have their focal length and aperture but not always their filter size.
 
 Then add **Worth now**, **You paid**, **Bought on** and **Condition**. **Status** is Owned, For sale, Sold or Wishlist.
 
