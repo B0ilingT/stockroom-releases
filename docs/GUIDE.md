@@ -103,28 +103,28 @@ Lens cards show the brand, focal length, widest aperture and price. A lens's pag
 Accessories are everything else: flashes, light meters, filters, viewfinders, film backs, grips, straps, bags and tripods. Add one with **+ → Accessory**, or from a camera's page so it's linked to that camera. They count towards your kit value and have their own total.
 
 ### Prices from eBay
-<!-- also: value, valuation, market price, second hand price, ebay, sold listings, mpb, check price, average, refresh prices -->
+<!-- also: value, valuation, market price, second hand price, ebay, sold listings, mpb, check price, average, refresh prices, manual price, set price, my own price -->
 <!-- shot: prices | Prices: what it's worth, the range it sold for, and where to look. -->
 
-eBay doesn't let apps read its web pages, so Stockroom gets prices two ways:
+eBay doesn't let apps read its web pages, so Stockroom gets prices in one of three ways:
 
-- **With eBay keys** (best): Stockroom asks eBay's official API for used listings of each item and uses the middle of them: it leaves out the cheapest and dearest quarter, and anything far from the rest, so a stray lens cap or a boxed mint example doesn't move the figure. It needs at least three listings. These are **asking prices** of live listings, so the page says **Listed range**.
-- **Without keys**: **Prices** on an item's page opens eBay's **sold listings** for it inside Stockroom. Have a look, then close it, and Stockroom averages the sold prices on the page the same way and shows the **Sold range**.
+- **With a CompsAPI key** (best): real **sold prices** from eBay, through a third-party service. Stockroom uses the middle of them: it leaves out the cheapest and dearest quarter, and anything far from the rest, so a stray lens cap or a boxed mint example doesn't move the figure. It needs at least three sales, and shows the **Sold range**.
+- **With eBay keys**: eBay's own API, which only knows what's **listed now**, so the page says **Listed range**. Stockroom uses it when CompsAPI finds no sales, or if it's the only key you've added.
+- **By hand**: on an item's page, **Prices → Set the price yourself**. Type the price and tap **Save price**. A price you set isn't rechecked when Stockroom opens. **Look it up yourself** opens eBay's sold listings and MPB in Safari.
 
-- **Check eBay prices** on Gear checks everything you own (it needs keys). **Prices** on an item's page checks just that one, and links to eBay and MPB if you want to look yourself.
-- When Stockroom opens it rechecks prices older than **Settings → Recheck prices after**, if you've added keys. Turn **Check eBay prices on launch** off if you'd rather not.
+- **Check eBay prices** on Gear checks everything you own (it needs a key). **Check eBay now** on an item's Prices checks just that one.
+- When Stockroom opens it rechecks prices older than **Settings → Recheck prices after**, if you've added a key. Turn **Check eBay prices on launch** off if you'd rather not.
 - Prices are a guide to what gear sells for, not an offer.
 
-### eBay keys
-<!-- also: ebay api, api key, client id, client secret, app id, cert id, developer account, keychain -->
+### Price services
+<!-- also: ebay keys, ebay api, compsapi, api key, client id, client secret, app id, cert id, developer account, keychain, sold prices -->
 
-Keys let Stockroom ask eBay for prices on its own. They're free:
+**Settings → Price services** takes a key from either service. Both are free to start:
 
-1. Sign up at **developer.ebay.com** (approval can take a working day).
-2. Under **Application keys**, make a **Production** keyset.
-3. In Stockroom go to **Settings → eBay keys** and paste the **App ID (Client ID)** and **Cert ID (Client Secret)**, then **Save**.
+- **CompsAPI** (sold prices): sign up at **compsapi.com** (100 checks a month free, no card), copy your API key and paste it into **API key**. It's a third-party service, and Stockroom sends it only the item's name.
+- **eBay keys** (listed prices): sign up at **developer.ebay.com** (approval can take a working day), make a **Production** keyset under **Application keys**, and paste the **App ID (Client ID)** and **Cert ID (Client Secret)**.
 
-The keys are kept in your iPhone's **Keychain**, never in Stockroom's data file, backups or exports. **Remove keys** in the same place deletes them.
+Tap **Save**. Keys are kept in your iPhone's **Keychain**, never in Stockroom's data file, backups or exports. **Remove** in the same place deletes them.
 
 ### Selling and wishlist
 <!-- also: sold, for sale, selling, wishlist, want, buy, profit, made, lost, target price -->

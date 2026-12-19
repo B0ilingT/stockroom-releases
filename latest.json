@@ -1,5 +1,5 @@
 {
- "version": "1.0.6",
- "notes": "• Loading film no longer shows a blank list when none of your films has rolls left. It says so and offers Add film. Set how many rolls you have with + when you add a film.",
+ "version": "1.0.7",
+ "notes": "• Real sold prices. Add a free CompsAPI key in Settings → Price services and Stockroom gets eBay sold prices, not just what's listed. eBay keys still work, and are used when CompsAPI finds no sales.\n• Set a price yourself. Prices on any item now has a box to type its price. Prices you set aren't rechecked when Stockroom opens.\n• The eBay page that opened inside Stockroom, and didn't work, is gone. Look it up yourself opens eBay's sold listings in Safari instead.",
  "url": "https://raw.githubusercontent.com/B0ilingT/stockroom-releases/main/Stockroom.js"
 }
