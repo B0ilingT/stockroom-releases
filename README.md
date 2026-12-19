@@ -4,7 +4,7 @@
 
 Your cameras, lenses and film in one place, and what your kit is worth. Stockroom is an iPhone app that runs inside [Scriptable](https://scriptable.app). No account, no server: everything stays on your phone.
 
-**Version 1.0.8**
+**Version 1.0.9**
 
 ## What it does
 

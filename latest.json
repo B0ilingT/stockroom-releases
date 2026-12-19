@@ -1,5 +1,5 @@
 {
- "version": "1.0.8",
- "notes": "• Nearly 1,500 lenses, up from about 200: the camera makers' own and the big independents (Sigma, Tamron, Tokina, Samyang, Zeiss, Voigtländer, Laowa, Viltrox, TTArtisan, 7Artisans and more) on every common mount, from the open Lensfun database.\n• Sony E: every A7, A9, A1, A6000-series, NEX and ZV camera, and about 190 E-mount lenses.",
+ "version": "1.0.9",
+ "notes": "• Search forgives typos. A misspelt brand or a range that's slightly off still finds the closest cameras and lenses, and lenses that fit a camera you own come first.\n• Add it yourself. When something isn't in the list, one tap puts what you typed into the form, ready for the rest of the details.",
  "url": "https://raw.githubusercontent.com/B0ilingT/stockroom-releases/main/Stockroom.js"
 }
