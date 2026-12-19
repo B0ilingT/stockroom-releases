@@ -1,5 +1,5 @@
 {
- "version": "1.0.5",
- "notes": "• Smooth, website-style motion. Pages open out of the card you tap and shrink back into it with the same curves, the old page dims behind, and the light/dark switch grows or shrinks across the screen. Cards rise in as you scroll to them.\n• Press and weight. Everything you tap presses in and springs back. Pull a page down or swipe in from the left edge to close it, swipe between tabs, and flick sheets away: they follow your finger, carry your speed and spring back if you don't go far enough.\n• eBay prices that work. eBay blocks apps from reading its pages, so Stockroom now uses eBay's official API with your own free keys (Settings → eBay keys, kept only in the Keychain). Until you have keys, Prices opens eBay's sold listings inside the app and averages them when you close it.\n• Better camera drawings. Cameras are now drawn three-quarter on, lit from above, with real depth, knurled dials and glass lenses.\n• Over 1,100 cameras: the mainstream makers' film cameras from the 1960s on, including more SLRs, compacts and rangefinders, and US and European names for the same camera.",
+ "version": "1.0.6",
+ "notes": "• Loading film no longer shows a blank list when none of your films has rolls left. It says so and offers Add film. Set how many rolls you have with + when you add a film.",
  "url": "https://raw.githubusercontent.com/B0ilingT/stockroom-releases/main/Stockroom.js"
 }

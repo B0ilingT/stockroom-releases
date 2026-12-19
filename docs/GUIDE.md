@@ -160,7 +160,7 @@ Each film is drawn as a box in its maker's colours with its speed on the front. 
 <!-- also: load, put film in, insert film, ei, rate, push, pull, iso, box speed -->
 <!-- shot: load | Loading a roll: the camera, the film, and the speed you'll rate it at. -->
 
-Tap **Load film** on Gear, **Load a camera** on Film, **Load film** on an empty camera's page, or **Load into a camera** on a film's page. Choose the camera and the film, and if you're pushing or pulling, the speed you'll rate it at (**EI**). Stockroom tells you how many stops that is, to tell the lab. Loading takes one roll out of stock.
+Tap **Load film** on Gear, **Load a camera** on Film, **Load film** on an empty camera's page, or **Load into a camera** on a film's page. Choose the camera and the film, and if you're pushing or pulling, the speed you'll rate it at (**EI**). Stockroom tells you how many stops that is, to tell the lab. Loading takes one roll out of stock. Only films with rolls left can be loaded: if none have, the film list says so and offers **Add film**.
 
 ### Rolls
 <!-- also: roll, finished, shot, develop, developed, lab, unload, take out, in cameras, to develop -->
