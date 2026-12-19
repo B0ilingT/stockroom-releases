@@ -112,6 +112,7 @@ eBay doesn't let apps read its web pages, so Stockroom gets prices in one of thr
 - **With eBay keys**: eBay's own API, which only knows what's **listed now**, so the page says **Listed range**. Stockroom uses it when CompsAPI finds no sales, or if it's the only key you've added.
 - **By hand**: on an item's page, **Prices → Set the price yourself**. Type the price and tap **Save price**. A price you set isn't rechecked when Stockroom opens. **Look it up yourself** opens eBay's sold listings and MPB in Safari.
 
+- Each search's answer is kept for a day, so checking again, or checking everything, doesn't use up the service's daily allowance twice. Lenses are searched by maker, focal length and aperture (for example "Acme 35mm f/2"), the way sellers list them.
 - **Check eBay prices** on Gear checks everything you own (it needs a key). **Check eBay now** on an item's Prices checks just that one.
 - When Stockroom opens it rechecks prices older than **Settings → Recheck prices after**, if you've added a key. Turn **Check eBay prices on launch** off if you'd rather not.
 - Prices are a guide to what gear sells for, not an offer.

@@ -1,5 +1,5 @@
 {
- "version": "1.0.9",
- "notes": "• Search forgives typos. A misspelt brand or a range that's slightly off still finds the closest cameras and lenses, and lenses that fit a camera you own come first.\n• Add it yourself. When something isn't in the list, one tap puts what you typed into the form, ready for the rest of the details.",
+ "version": "1.0.10",
+ "notes": "• Lens prices work. Lenses are now searched on eBay by maker, focal length and aperture, the way sellers list them, instead of their full catalogue name with its codes.\n• Prices are kept for a day. Checking the same thing again within a day uses the saved answer, so the price service's daily allowance lasts.",
  "url": "https://raw.githubusercontent.com/B0ilingT/stockroom-releases/main/Stockroom.js"
 }
